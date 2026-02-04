@@ -1,3 +1,95 @@
+# Visual Studio / .NET
+## Build folders
+[Bb]in/
+[Oo]bj/
+build/
+dist/
+publish/
+artifacts/
+TestResults/
+
+## Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.vcxproj.user
+*.csproj.user
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+npm-packages-offline-cache/
+/.parcel-cache/
+
+# Environment files
+.env
+.env.*.local
+.env.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+coverage-final.json
+nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Database files
+*.mdf
+*.ldf
+
+# Test results
+TestResults/
+
+# Misc IDE/workspace files
+.vscode/
+*.code-workspace
+
+# Composer / PHP vendor (if ever added)
+vendor/
+
+# Ignore sensitive local settings
+local.settings.json
+
+# Coverage and profiling
+*.coverage
+*.coveragexml
+
+# Other common unwanted files
+*.bak
+*.swp
+*.swo
+
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies

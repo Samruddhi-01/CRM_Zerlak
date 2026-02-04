@@ -18,12 +18,14 @@ com\startica\privateapp\reports\dto\CandidateReportResponse$CandidatesByOpening.
 com\startica\privateapp\controller\AuthController.class
 com\startica\privateapp\model\CandidateHistory.class
 com\startica\privateapp\auth\dto\LoginRequest.class
+com\startica\privateapp\auth\dto\UpdateProfileRequest.class
 com\startica\privateapp\candidate\dto\CandidateResponse$CandidateResponseBuilder.class
 com\startica\privateapp\reports\dto\JobOpeningReportResponse$OpeningReportItem$OpeningReportItemBuilder.class
 com\startica\privateapp\opening\model\CandidateOpening.class
 com\startica\privateapp\analytics\service\AnalyticsService.class
 com\startica\privateapp\common\response\PageResponse.class
 com\startica\privateapp\dto\HRPerformanceDTO$HRPerformanceDTOBuilder.class
+com\startica\privateapp\auth\service\AccountService.class
 com\startica\privateapp\search\dto\SearchResultPage$SearchResultPageBuilder.class
 com\startica\privateapp\search\dto\SavedSearchRequest$SavedSearchRequestBuilder.class
 com\startica\privateapp\reports\controller\ReportsController.class
@@ -121,6 +123,7 @@ com\startica\privateapp\dto\CandidateDTO.class
 com\startica\privateapp\dto\RegisterRequest.class
 com\startica\privateapp\search\dto\JobOpeningSearchRequest.class
 com\startica\privateapp\service\CandidateService_NEW.class
+com\startica\privateapp\auth\service\AccountServiceImpl.class
 com\startica\privateapp\search\dto\GlobalSearchResponse$HRUserSearchResult.class
 com\startica\privateapp\candidate\dto\UpdateStatusRequest.class
 com\startica\privateapp\analytics\dto\HRPerformanceResponse$HRPerformanceResponseBuilder.class
