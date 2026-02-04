@@ -325,10 +325,12 @@ const referenceOptions = React.useMemo(() => {
       </div>
     );
   }
+
   return (
     <div className="app-root">
       <Toaster />
       <Sidebar />
+
       <div className="main-wrapper">
         <main className="content">
           <div className="appointment-form-container">
@@ -622,6 +624,7 @@ const referenceOptions = React.useMemo(() => {
                       />
                     </div>
                   </div>
+
                   {/* Form Actions */}
                   <div className="appointment-form-actions">
                     <button

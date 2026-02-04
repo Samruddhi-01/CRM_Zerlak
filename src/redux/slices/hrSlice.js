@@ -21,7 +21,7 @@ export const fetchHRUsers = createAsyncThunk(
   "hr/fetchHRUsers",
   async (_, { rejectWithValue }) => {
     try {
-      const response = await apiService.get("/admin/hr");
+      const response = await apiService.get("/api/admin/hr");
       return response.data.data || response.data;
     } catch (error) {
       return rejectWithValue(
@@ -38,7 +38,7 @@ export const fetchHRUsersPaginated = createAsyncThunk(
   "hr/fetchHRUsersPaginated",
   async ({ page = 0, size = 10 }, { rejectWithValue }) => {
     try {
-      const response = await apiService.get("/admin/hr/paginated", {
+      const response = await apiService.get("/api/admin/hr/paginated", {
         params: { page, size },
       });
       return response.data.data || response.data;
@@ -57,7 +57,7 @@ export const fetchHRById = createAsyncThunk(
   "hr/fetchHRById",
   async (id, { rejectWithValue }) => {
     try {
-      const response = await apiService.get(`/admin/hr/${id}`);
+      const response = await apiService.get(`/api/admin/hr/${id}`);
       return response.data.data || response.data;
     } catch (error) {
       return rejectWithValue(
@@ -74,7 +74,7 @@ export const createHRUser = createAsyncThunk(
   "hr/createHRUser",
   async (hrData, { rejectWithValue }) => {
     try {
-      const response = await apiService.post("/admin/hr", hrData);
+      const response = await apiService.post("/api/admin/hr", hrData);
       return response.data.data || response.data;
     } catch (error) {
       return rejectWithValue(
@@ -91,7 +91,7 @@ export const updateHRUser = createAsyncThunk(
   "hr/updateHRUser",
   async ({ id, data }, { rejectWithValue }) => {
     try {
-      const response = await apiService.put(`/admin/hr/${id}`, data);
+      const response = await apiService.put(`/api/admin/hr/${id}`, data);
       return response.data.data || response.data;
     } catch (error) {
       return rejectWithValue(
@@ -108,7 +108,7 @@ export const updateHRStatus = createAsyncThunk(
   "hr/updateStatus",
   async ({ id, active }, { rejectWithValue }) => {
     try {
-      await apiService.patch(`/admin/hr/${id}/status?active=${active}`);
+      await apiService.patch(`/api/admin/hr/${id}/status?active=${active}`);
 
       // IMPORTANT: return our own payload
       return { id, active };
@@ -126,7 +126,7 @@ export const deleteHRUser = createAsyncThunk(
   "hr/deleteHRUser",
   async (id, { rejectWithValue }) => {
     try {
-      await apiService.delete(`/admin/hr/${id}`);
+      await apiService.delete(`/api/admin/hr/${id}`);
       return id;
     } catch (error) {
       return rejectWithValue(
